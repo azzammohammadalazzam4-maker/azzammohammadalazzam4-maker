@@ -2,6 +2,8 @@
 
 **AI systems & local-first infrastructure** — building AI tooling that runs on your own machine, with explicit safety boundaries and honest engineering reports.
 
+🌐 **مركز المشاريع — فهرس كامل للمشاريع التسعة:** [azzammohammadalazzam4-maker.github.io](https://azzammohammadalazzam4-maker.github.io/)
+
 ---
 
 ## المشاريع | Projects
