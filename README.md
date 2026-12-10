@@ -2,7 +2,7 @@
 
 **AI systems & local-first infrastructure** — building AI tooling that runs on your own machine, with explicit safety boundaries and honest engineering reports.
 
-🌐 **Project hub — full index of all ten projects:** [azzammohammadalazzam4-maker.github.io](https://azzammohammadalazzam4-maker.github.io/)
+🌐 **Project hub — full index of all eleven projects:** [azzammohammadalazzam4-maker.github.io](https://azzammohammadalazzam4-maker.github.io/)
 
 ---
 
@@ -20,6 +20,7 @@
 | 8 | **[ROOTTRACE](https://github.com/azzammohammadalazzam4-maker/ROOTTRACE)** | Local software fault diagnosis and root-cause analysis. | Rust | MIT |
 | 9 | **[git-pulse](https://github.com/azzammohammadalazzam4-maker/git-pulse)** | Generates AI-powered changelogs and commit summaries for Git repositories. | TypeScript | MIT |
 | 10 | **[aether-engine](https://github.com/azzammohammadalazzam4-maker/aether-engine)** | A from-scratch pure-Rust (std-only) local LLM inference engine: real GGUF loading, real CPU token generation, and an OpenAI-compatible server. | Rust | MIT |
+| 11 | **[REVERSA](https://github.com/azzammohammadalazzam4-maker/REVERSA)** | A local-first digital state recovery engine: records every file change, keeps each version in a content-addressed store, plans a safe restore, and verifies every restored byte with SHA-256. | Rust · React | MIT |
 
 ---
 
